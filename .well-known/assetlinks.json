@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.demo.passkey",
+      "sha256_cert_fingerprints": [
+        "51:94:26:2B:0D:BB:6A:4C:46:98:73:5A:8F:C4:21:49:DA:0B:13:23:34:A2:38:5F:CF:A2:1C:F0:AC:E5:B1:18"
+      ]
+    }
+  }
+]
